@@ -2,877 +2,281 @@
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Journey - Bold Stories</title>
-  	<link rel="icon" href="assests/favicon2.png" type="image/png">
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Off the Keyboard — Naman Naitik</title>
+	<meta name="description" content="Travel, fitness and photography — life outside the code.">
+	<link rel="icon" href="assests/favicon2.png" type="image/png">
 
-  <link rel="stylesheet" href="blog.css">
-  <link
-    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Poppins:wght@300;400;600;700;800&display=swap"
-    rel="stylesheet">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link
+		href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap"
+		rel="stylesheet">
+	<link rel="stylesheet" href="style.css">
+	<link rel="stylesheet" href="blog.css">
 </head>
 
-<body data-theme="light">
-  <!-- Navigation -->
-  <nav class="blog-nav">
-    <div class="nav-wrapper">
-      <a href="index.html" class="nav-logo">← Back</a>
-      <button class="theme-toggle" type="button" aria-label="Toggle theme">
-        <span class="theme-toggle-icon">🌙</span>
-        <span class="theme-toggle-label">Dark</span>
-      </button>
-      <h1 class="nav-title">My Story</h1>
+<body>
+	<!-- ============ NAV ============ -->
+	<header class="nav" id="nav">
+		<a href="index.html" class="nav-brand"><span class="brand-dot"></span>namannaitik34</a>
+		<nav class="nav-links" id="nav-links" aria-label="Blog navigation">
+			<a href="#travel">Travel</a>
+			<a href="#fitness">Fitness</a>
+			<a href="#photography">Photos</a>
+			<a href="#notes">Notes</a>
+			<a href="#playlist">Playlist</a>
+		</nav>
+		<div class="nav-actions">
+			<a href="index.html" class="btn btn-ghost btn-sm">← Portfolio</a>
+			<a href="index.html#contact" class="btn btn-accent btn-sm">Let's talk</a>
+			<button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false"
+				aria-controls="nav-links"><span></span><span></span></button>
+		</div>
+	</header>
 
-      <div class="nav-actions">
-        <div class="nav-links">
-          <a href="#travel">Travel</a>
-          <a href="#fitness">Fitness</a>
-          <a href="#articles">Articles</a>
-          <a href="#photography">Photos</a>
-        </div>
+	<main id="top">
+		<!-- ============ HERO ============ -->
+		<section class="b-hero container" aria-label="Intro">
+			<div class="b-hero-copy">
+				<div class="status-pill"><span class="pulse"></span>Off the keyboard</div>
+				<h1 class="b-hero-title">Developer by day,<br><em>explorer</em> by heart.</h1>
+				<p class="hero-sub">Documenting life outside the code — offbeat treks, early-morning training and the
+					photos in between.</p>
+				<div class="hero-ctas">
+					<a href="#travel" class="btn btn-accent">Explore stories <span aria-hidden="true">→</span></a>
+					<a href="#photography" class="btn btn-ghost">View gallery</a>
+				</div>
+				<dl class="hero-meta">
+					<div><dt>Destinations</dt><dd>25+</dd></div>
+					<div><dt>Photos taken</dt><dd>1K+</dd></div>
+					<div><dt>Training</dt><dd>6× a week</dd></div>
+				</dl>
+			</div>
 
-      </div>
-    </div>
-  </nav>
+			<div class="b-collage" aria-hidden="true">
+				<figure class="ph c1"><img src="assests/blog/khumai.jpg" alt=""><figcaption>Khumai Danda · NP</figcaption></figure>
+				<figure class="ph c2"><img src="assests/blog/beaches.jpg" alt=""><figcaption>Shorelines</figcaption></figure>
+				<figure class="ph c3"><img src="assests/blog/forest.jpeg" alt=""><figcaption>On the trail</figcaption></figure>
+			</div>
+		</section>
 
-  <main class="blog-main">
-    <!-- Hero Section -->
-    <section class="hero">
-      <div class="hero-background">
-        <div class="hero-gradient"></div>
-        <div class="floating-shapes">
-          <div class="shape shape-1"></div>
-          <div class="shape shape-2"></div>
-          <div class="shape shape-3"></div>
-        </div>
-      </div>
-      <div class="hero-container">
-        <div class="hero-content">
-          <div class="hero-intro">
-            <span class="intro-line"></span>
-            <span class="intro-text">Welcome to my world</span>
-          </div>
-          <h1 class="hero-title">
-            <span class="title-line">Adventures</span>
-            <span class="title-line">Captured in</span>
-            <span class="title-line highlight">Frames & Stories</span>
-          </h1>
-          <p class="hero-desc">Developer by day, explorer by heart. Documenting life through travel, fitness, and photography.</p>
-          <div class="hero-cta">
-            <a href="#travel" class="cta-primary">Explore Stories</a>
-            <a href="#photography" class="cta-secondary">
-              <span class="cta-icon">📸</span>
-              View Gallery
-            </a>
-          </div>
-        </div>
-        <div class="hero-visual">
-          <div class="visual-grid">
-            <div class="grid-item item-1">
-              <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=500&fit=crop" alt="Mountains">
-              <span class="item-tag">Mountains</span>
-            </div>
-            <div class="grid-item item-2">
-              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=400&h=300&fit=crop" alt="Beach">
-              <span class="item-tag">Beaches</span>
-            </div>
-            <div class="grid-item item-3">
-              <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=300&fit=crop" alt="Fitness">
-              <span class="item-tag">Fitness</span>
-            </div>
-          </div>
-          <div class="visual-stats">
-            <div class="stat-pill">
-              <span class="stat-number">25+</span>
-              <span class="stat-label">Destinations</span>
-            </div>
-            <div class="stat-pill">
-              <span class="stat-number">1K+</span>
-              <span class="stat-label">Photos</span>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="scroll-hint">
-        <span>Scroll to explore</span>
-        <div class="scroll-line"></div>
-      </div>
-    </section>
+		<!-- ============ STORY HIGHLIGHTS ============ -->
+		<section class="highlights container" aria-label="Story highlights">
+			<div class="highlights-head">
+				<span class="eyebrow">Highlights</span>
+				<span class="hint">Tap a story · drag to scroll →</span>
+			</div>
+			<div class="highlights-track" id="highlights">
+				<button type="button" class="hl" data-src="assests/blog/pokhara.png"><span class="hl-ring"><img src="assests/blog/pokhara.png" alt=""></span><span>Pokhara</span></button>
+				<button type="button" class="hl" data-src="assests/blog/saripakha.jpeg"><span class="hl-ring"><img src="assests/blog/saripakha.jpeg" alt=""></span><span>Saripakha</span></button>
+				<button type="button" class="hl" data-src="assests/blog/chichimle.jpg"><span class="hl-ring"><img src="assests/blog/chichimle.jpg" alt=""></span><span>Chichimle</span></button>
+				<button type="button" class="hl" data-src="assests/blog/khumai1.jpg"><span class="hl-ring"><img src="assests/blog/khumai1.jpg" alt=""></span><span>Khumai</span></button>
+				<button type="button" class="hl" data-src="assests/blog/pachmarhi.png"><span class="hl-ring"><img src="assests/blog/pachmarhi.png" alt=""></span><span>Pachmarhi</span></button>
+				<button type="button" class="hl" data-src="assests/blog/aesthetics.jpg"><span class="hl-ring"><img src="assests/blog/aesthetics.jpg" alt=""></span><span>Varanasi</span></button>
+				<button type="button" class="hl" data-src="assests/blog/fort.jpg"><span class="hl-ring"><img src="assests/blog/fort.jpg" alt=""></span><span>Jodhpur</span></button>
+				<button type="button" class="hl" data-src="assests/blog/aesthetics1.jpg"><span class="hl-ring"><img src="assests/blog/aesthetics1.jpg" alt=""></span><span>Pondicherry</span></button>
+				<button type="button" class="hl" data-src="assests/blog/beaches.jpg"><span class="hl-ring"><img src="assests/blog/beaches.jpg" alt=""></span><span>Chennai</span></button>
+			</div>
+		</section>
 
-    <div class="container">
-        <h1>Vibe with me🎶</h1>
-        <p>Music that keeps me focused while building and exploring ideas.</p>
+		<!-- story viewer -->
+		<div class="story" id="story" role="dialog" aria-modal="true" aria-label="Story viewer" hidden>
+			<div class="story-frame">
+				<div class="story-bar"><span id="story-progress"></span></div>
+				<div class="story-top"><span id="story-label"></span><button type="button" class="story-x" aria-label="Close">✕</button></div>
+				<img id="story-img" src="" alt="">
+				<button type="button" class="story-nav prev" aria-label="Previous">‹</button>
+				<button type="button" class="story-nav next" aria-label="Next">›</button>
+			</div>
+		</div>
 
-        <div class="spotify-embed">
-            <iframe
-                data-testid="embed-iframe"
-                style="border-radius:12px"
-                src="https://open.spotify.com/embed/playlist/3IpDoXyKOPgxJvUJYsagyM?utm_source=generator"
-                width="100%"
-                height="352"
-                frameborder="0"
-                allowfullscreen=""
-                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-                loading="lazy">
-            </iframe>
-        </div>
+		<!-- ============ TRAVEL ============ -->
+		<section id="travel" class="section container" aria-labelledby="travel-title">
+			<div class="section-head">
+				<span class="eyebrow">01 — Travel</span>
+				<h2 id="travel-title" class="section-title">Wanderlust, <em>logged.</em></h2>
+				<p class="section-sub">Offbeat trails over checklists. A few places that stuck with me.</p>
+			</div>
 
-    <!-- Travel Section -->
-    <section class="section travel-section" id="travel">
-      <div class="section-header">
-        <h2 class="section-title">Wanderlust Chronicles</h2>
-        <p class="section-subtitle">Exploring the world's most incredible places</p>
-      </div>
+			<article class="trek reveal">
+				<div class="trek-img"><img src="assests/blog/khumai.jpg" alt="Himalayan view from Khumai Danda, Nepal" loading="lazy"></div>
+				<div class="trek-body">
+					<span class="tag tag-accent">Featured trek</span>
+					<h3>Khumai Danda</h3>
+					<p>A stunning 4-day offbeat trek in Nepal's Annapurna region with breathtaking Himalayan views.</p>
+					<dl class="trek-meta">
+						<div><dt>Where</dt><dd>Nepal</dd></div>
+						<div><dt>When</dt><dd>2025</dd></div>
+						<div><dt>Altitude</dt><dd>3,300 m</dd></div>
+						<div><dt>Duration</dt><dd>4 days</dd></div>
+					</dl>
+				</div>
+			</article>
 
-      <div class="travel-showcase">
-        <div class="featured-travel">
-          <div class="featured-tag">✦ FEATURED</div>
-          <div class="featured-image nepal">
-            <img src="assests/blog/khumai.jpg" alt="Nepal Himalayas">
-          </div>
-          <div class="featured-content">
-            <h3>Khumai Danda</h3>
-            <p>A stunning 4-day offbeat trek in Nepal's Annapurna region with breathtaking Himalayan views.</p>
-            <div class="travel-meta">
-              <span>📍 Nepal</span>
-              <span>🗓 2025</span>
-              <span>⛰ 3,300m</span>
-            </div>
-          </div>
-        </div>
+			<div class="places">
+				<figure class="place reveal"><img src="assests/blog/beaches.jpg" alt="Beach" loading="lazy"><figcaption><b>Beaches</b><span>Crystal waters &amp; golden sands</span></figcaption></figure>
+				<figure class="place reveal"><img src="assests/blog/mountains.jpg" alt="Mountains" loading="lazy"><figcaption><b>Mountains</b><span>Alpine peaks &amp; misty trails</span></figcaption></figure>
+				<figure class="place reveal"><img src="assests/blog/aesthetics.jpg" alt="Ghats" loading="lazy"><figcaption><b>Spiritual</b><span>Sacred sites &amp; slow mornings</span></figcaption></figure>
+				<figure class="place reveal"><img src="assests/blog/forest.jpeg" alt="Forest" loading="lazy"><figcaption><b>Forests</b><span>Lush greens &amp; hidden paths</span></figcaption></figure>
+				<figure class="place reveal"><img src="assests/blog/fort.jpg" alt="Fort" loading="lazy"><figcaption><b>Forts</b><span>Historic landmarks &amp; old stone</span></figcaption></figure>
+				<figure class="place reveal"><img src="assests/blog/aesthetics1.jpg" alt="Aesthetic street" loading="lazy"><figcaption><b>Aesthetic</b><span>Dreamy spots &amp; perfect frames</span></figcaption></figure>
+			</div>
+		</section>
 
+		<!-- ============ FITNESS ============ -->
+		<section id="fitness" class="section container" aria-labelledby="fit-title">
+			<div class="section-head">
+				<span class="eyebrow">02 — Fitness</span>
+				<h2 id="fit-title" class="section-title">Strength &amp; <em>discipline.</em></h2>
+				<p class="section-sub">3+ years of consistency. Not about perfection — about persistence.</p>
+			</div>
 
-        <div class="travel-grid">
-          <div class="travel-item">
-            <div class="travel-card-image beaches">
-              <img src="assests/blog/beaches.jpg"
-                alt="Beaches">
-            </div>
-            <div class="travel-item-content">
-              <h4>Beaches</h4>
-              <p>Crystal waters & golden sands</p>
-            </div>
-          </div>
-          <div class="travel-item">
-            <div class="travel-card-image mountains">
-              <img src="assests/blog/mountains.jpg"
-                alt="Mountains">
-            </div>
-            <div class="travel-item-content">
-              <h4>Mountains</h4>
-              <p>Alpine peaks & misty trails</p>
-            </div>
-          </div>
-          <div class="travel-item">
-            <div class="travel-card-image religious">
-              <img src="assests/blog/aesthetics.jpg"
-                alt="Religious">
-            </div>
-            <div class="travel-item-content">
-              <h4>Religious</h4>
-              <p>Spiritual sites & sacred journeys</p>
-            </div>
-          </div>
-          <div class="travel-item">
-            <div class="travel-card-image forests">
-              <img src="assests/blog/forest.jpeg"
-                alt="Forests">
-            </div>
-            <div class="travel-item-content">
-              <h4>Forests</h4>
-              <p>Lush greens & hidden paths</p>
-            </div>
-          </div>
-          <div class="travel-item">
-            <div class="travel-card-image deserts">
-              <img src="assests/blog/fort.jpg"
-                alt="Deserts">
-            </div>
-            <div class="travel-item-content">
-              <h4>Forts</h4>
-              <p>Historic landmarks & ancient architecture</p>
-            </div>
-          </div>
-          <div class="travel-item">
-            <div class="travel-card-image aesthetic">
-              <img src="assests/blog/aesthetics1.jpg"
-                alt="Aesthetic">
-            </div>
-            <div class="travel-item-content">
-              <h4>Aesthetic</h4>
-              <p>Dreamy spots & perfect frames</p>
-            </div>
-          </div>
-        </div>
-      </div>
+			<div class="fit-bento">
+				<div class="tile tile-week reveal">
+					<span class="tile-k">This week</span>
+					<h3>Strength training</h3>
+					<p>Compound movements &amp; progressive overload.</p>
+					<div class="week" aria-label="Six of seven days trained">
+						<div><i style="--h:70%"></i><span>M</span></div>
+						<div><i style="--h:85%"></i><span>T</span></div>
+						<div><i style="--h:55%"></i><span>W</span></div>
+						<div><i style="--h:90%"></i><span>T</span></div>
+						<div><i style="--h:75%"></i><span>F</span></div>
+						<div><i style="--h:100%"></i><span>S</span></div>
+						<div class="rest"><i style="--h:12%"></i><span>S</span></div>
+					</div>
+				</div>
+				<div class="tile tile-stat reveal"><b>6×</b><span>days / week</span></div>
+				<div class="tile tile-ride reveal">
+					<span class="tile-k">Cardio · Morning ride</span>
+					<svg class="ride-map" viewBox="0 0 200 220" aria-hidden="true">
+						<path class="ride-grid" d="M0 40H200M0 90H200M0 140H200M0 190H200M40 0V220M100 0V220M160 0V220"/>
+						<path class="ride-path" d="M38 196 L44 150 L70 146 L74 104 L60 96 L66 58 L104 54 L110 24 L150 22 L156 60 L128 66 L132 112 L166 118"/>
+						<circle class="ride-start" cx="38" cy="196" r="6"/><circle class="ride-end" cx="166" cy="118" r="6"/>
+					</svg>
+					<dl class="ride-stats">
+						<div><dt>Distance</dt><dd>8.51 km</dd></div>
+						<div><dt>Elev.</dt><dd>59 m</dd></div>
+						<div><dt>Time</dt><dd>26m 6s</dd></div>
+					</dl>
+				</div>
+				<div class="tile tile-stat reveal"><b>50+</b><span>km monthly</span></div>
+				<div class="tile tile-quote reveal"><blockquote>“The body achieves what the mind believes.”</blockquote></div>
+				<div class="tile tile-text reveal"><span class="tile-ico">◎</span><h3>Flexibility</h3><p>Mobility work so the lifts stay pain-free.</p></div>
+				<div class="tile tile-text reveal"><span class="tile-ico">✦</span><h3>Nutrition</h3><p>Protein first, simple meals, no crash diets.</p></div>
+				<div class="tile tile-stat accent reveal"><b>2×</b><span>strength gained</span></div>
+			</div>
 
-      <!-- Story Viewer Modal -->
-      <div class="story-viewer" id="storyViewer">
-        <div class="story-viewer-backdrop"></div>
-        <div class="story-viewer-content">
-          <button class="story-close" aria-label="Close story">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M18 6L6 18M6 6l12 12"/>
-            </svg>
-          </button>
-          <div class="story-progress">
-            <div class="story-progress-bar"></div>
-          </div>
-          <button class="story-nav-btn story-prev" aria-label="Previous story">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-              <polyline points="15 18 9 12 15 6"></polyline>
-            </svg>
-          </button>
-          <button class="story-nav-btn story-next" aria-label="Next story">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-              <polyline points="9 18 15 12 9 6"></polyline>
-            </svg>
-          </button>
-          <img class="story-viewer-image" src="" alt="Story">
-          <div class="story-viewer-info">
-            <span class="story-viewer-label"></span>
-          </div>
-        </div>
-      </div>
+			<ol class="pillars reveal">
+				<li><span>01</span><h4>Consistency</h4><p>Showing up every day, rain or shine.</p></li>
+				<li><span>02</span><h4>Progressive</h4><p>Always pushing limits, never settling.</p></li>
+				<li><span>03</span><h4>Balance</h4><p>Rest, recovery and mindful eating.</p></li>
+				<li><span>04</span><h4>Discipline</h4><p>When motivation fades, habits remain.</p></li>
+			</ol>
+		</section>
 
-      <!-- Instagram Style Story Highlights -->
-      <div class="story-highlights">
-        <div class="highlights-header">
-          <h3 class="highlights-title">Story Highlights</h3>
-          <div class="scroll-indicator">
-            <span class="scroll-text">Scroll</span>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M5 12h14M12 5l7 7-7 7"/>
-            </svg>
-          </div>
-        </div>
-        
-        <div class="highlights-wrapper">
-          <div class="highlights-track">
-            <div class="highlight-item" data-full="assests/blog/pokhara.png" data-label="Nepal">
-              <div class="highlight-ring">
-                <div class="highlight-image">
-                  <img src="assests/blog/pokhara.png" alt="Nepal">
-                </div>
-              </div>
-              <span class="highlight-label">pokhara</span>
-            </div>
-            <div class="highlight-item" data-full="assests/blog/saripakha.jpeg" data-label="Greece">
-              <div class="highlight-ring">
-                <div class="highlight-image">
-                  <img src="assests/blog/saripakha.jpeg" alt="Greece">
-                </div>
-              </div>
-              <span class="highlight-label">saripakha</span>
-            </div>
-            <div class="highlight-item" data-full="assests/blog/chichimle.jpg" data-label="Desert">
-              <div class="highlight-ring">
-                <div class="highlight-image">
-                  <img src="assests/blog/chichimle.jpg" alt="Desert">
-                </div>
-              </div>
-              <span class="highlight-label">chichimle</span>
-            </div>
-            <div class="highlight-item" data-full="assests/blog/khumai1.jpg" data-label="Tokyo">
-              <div class="highlight-ring">
-                <div class="highlight-image">
-                  <img src="assests/blog/khumai1.jpg" alt="Tokyo">
-                </div>
-              </div>
-              <span class="highlight-label">khumai</span>
-            </div>
-            <div class="highlight-item" data-full="assests/blog/pachmarhi.png" data-label="Jungle">
-              <div class="highlight-ring">
-                <div class="highlight-image">
-                  <img src="assests/blog/pachmarhi.png" alt="Jungle">
-                </div>
-              </div>
-              <span class="highlight-label">pachmarhi</span>
-            </div>
-            <div class="highlight-item" data-full="assests/blog/aesthetics.jpg" data-label="Alps">
-              <div class="highlight-ring">
-                <div class="highlight-image">
-                  <img src="assests/blog/aesthetics.jpg" alt="Alps">
-                </div>
-              </div>
-              <span class="highlight-label">varanasi</span>
-            </div>
-            <div class="highlight-item" data-full="assests/blog/fort.jpg" data-label="Dubai">
-              <div class="highlight-ring">
-                <div class="highlight-image">
-                  <img src="assests/blog/fort.jpg" alt="Dubai">
-                </div>
-              </div>
-              <span class="highlight-label">jodhpur</span>
-            </div>
-            <div class="highlight-item" data-full="assests/blog/aesthetics1.jpg" data-label="Swiss">
-              <div class="highlight-ring">
-                <div class="highlight-image">
-                  <img src="assests/blog/aesthetics1.jpg" alt="Swiss">
-                </div>
-              </div>
-              <span class="highlight-label">pondicherry</span>
-            </div>
-            <div class="highlight-item" data-full="assests/blog/beaches.jpg" data-label="More...">
-              <div class="highlight-ring viewed">
-                <div class="highlight-image">
-                  <img src="assests/blog/beaches.jpg" alt="More">
-                </div>
-              </div>
-              <span class="highlight-label">chennai</span>
-            </div>
-            <div class="highlight-item" data-full="assests/blog/rameshwaram.jpg" data-label="More...">
-              <div class="highlight-ring viewed">
-                <div class="highlight-image">
-                  <img src="assests/blog/rameshwaram.jpg" alt="More">
-                </div>
-              </div>
-              <span class="highlight-label">Rameshwaram</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+		<!-- ============ PHOTOGRAPHY ============ -->
+		<section id="photography" class="section container" aria-labelledby="photo-title">
+			<div class="section-head">
+				<span class="eyebrow">03 — Photography</span>
+				<h2 id="photo-title" class="section-title">Through the <em>lens.</em></h2>
+				<p class="section-sub">Moments, colours and stories in every frame.</p>
+			</div>
 
-    <!-- Fitness Section -->
-    <section class="section fitness-section" id="fitness">
-      <div class="fitness-wrapper">
-        <div class="fitness-header">
-          <div class="fitness-label">
-            <span class="label-dot"></span>
-            <span>Fitness Journey</span>
-          </div>
-          <h2 class="fitness-title">Building <span class="accent">Strength</span> & Discipline</h2>
-          <p class="fitness-subtitle">3+ years of consistency. Not about perfection, but persistence.</p>
-        </div>
+			<div class="gallery">
+				<figure class="shot tall reveal"><img src="assests/blog/sky.JPG" alt="Golden hour sky" loading="lazy"><figcaption><span>Landscapes</span>Golden hour</figcaption></figure>
+				<figure class="shot reveal"><img src="assests/blog/human.jpg" alt="Portrait" loading="lazy"><figcaption><span>Portraits</span>Human stories</figcaption></figure>
+				<figure class="shot reveal"><img src="assests/blog/night.jpeg" alt="Night sky" loading="lazy"><figcaption><span>Night sky</span>Star trails</figcaption></figure>
+				<figure class="shot wide reveal"><img src="assests/blog/urban.jpg" alt="City street" loading="lazy"><figcaption><span>Street</span>Urban vibes</figcaption></figure>
+				<figure class="shot reveal"><img src="assests/blog/beaches.jpg" alt="Beach at sunrise" loading="lazy"><figcaption><span>Beaches</span>Sunrise shores</figcaption></figure>
+				<figure class="shot reveal"><img src="assests/blog/aesthetics.jpg" alt="Rituals" loading="lazy"><figcaption><span>Spiritual</span>Rituals</figcaption></figure>
+				<figure class="shot reveal"><img src="assests/blog/mountains.jpg" alt="Peaks above the clouds" loading="lazy"><figcaption><span>Mountains</span>Above the clouds</figcaption></figure>
+			</div>
 
-        <div class="fitness-bento">
-          <div class="bento-item bento-main">
-            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&h=600&fit=crop" alt="Gym">
-            <div class="bento-overlay">
-              <span class="bento-tag">Daily Grind</span>
-              <h3>Strength Training</h3>
-              <p>Compound movements & progressive overload</p>
-            </div>
-          </div>
-          
-          <div class="bento-item bento-stat">
-            <div class="stat-content">
-              <span class="stat-big">6x</span>
-              <span class="stat-desc">Days / Week</span>
-            </div>
-          </div>
-          
-          <div class="bento-item bento-image">
-            <img src="assests/blog/biking.jpeg" alt="Running">
-            <span class="bento-label">Cardio</span>
-          </div>
-          
-          <div class="bento-item bento-image">
-            <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=400&h=400&fit=crop" alt="Yoga">
-            <span class="bento-label">Flexibility</span>
-          </div>
-          
-          <div class="bento-item bento-stat dark">
-            <div class="stat-content">
-              <span class="stat-big">50+</span>
-              <span class="stat-desc">km Monthly</span>
-            </div>
-          </div>
-          
-          <div class="bento-item bento-quote">
-            <blockquote>"The body achieves what the mind believes."</blockquote>
-          </div>
-          
-          <div class="bento-item bento-image wide">
-            <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=600&h=300&fit=crop" alt="Nutrition">
-            <span class="bento-label">Nutrition</span>
-          </div>
-          
-          <div class="bento-item bento-stat accent">
-            <div class="stat-content">
-              <span class="stat-big">2x</span>
-              <span class="stat-desc">Strength Gained</span>
-            </div>
-          </div>
-        </div>
+			<div class="photo-stats reveal">
+				<div><b>1K+</b><span>photos taken</span></div>
+				<div><b>6</b><span>categories</span></div>
+				<div><b>3+</b><span>years shooting</span></div>
+			</div>
+		</section>
 
-        <div class="fitness-pillars">
-          <div class="pillar-card">
-            <div class="pillar-number">01</div>
-            <h4>Consistency</h4>
-            <p>Showing up every day, rain or shine</p>
-          </div>
-          <div class="pillar-card">
-            <div class="pillar-number">02</div>
-            <h4>Progressive</h4>
-            <p>Always pushing limits, never settling</p>
-          </div>
-          <div class="pillar-card">
-            <div class="pillar-number">03</div>
-            <h4>Balance</h4>
-            <p>Rest, recovery, and mindful eating</p>
-          </div>
-          <div class="pillar-card">
-            <div class="pillar-number">04</div>
-            <h4>Discipline</h4>
-            <p>When motivation fades, habits remain</p>
-          </div>
-        </div>
-      </div>
-    </section>
+		<!-- ============ NOTES ============ -->
+		<section id="notes" class="section container" aria-labelledby="notes-title">
+			<div class="section-head">
+				<span class="eyebrow">04 — Notes</span>
+				<h2 id="notes-title" class="section-title">Things I'm <em>writing.</em></h2>
+				<p class="section-sub">Thoughts on building, moving and capturing moments.</p>
+			</div>
 
-    <!-- Photography Section -->
-    <section class="section photography-section" id="photography">
-      <div class="photo-wrapper">
-        <div class="photo-header">
-          <div class="photo-intro">
-            <span class="intro-line"></span>
-            <span class="intro-text">Photography</span>
-          </div>
-          <h2 class="photo-title">Through the <span class="gradient">Lens</span></h2>
-          <p class="photo-subtitle">Capturing moments, colors, and stories in every frame</p>
-        </div>
+			<div class="notes">
+				<article class="note featured reveal">
+					<span class="tag tag-accent note-flag">Featured</span>
+					<div class="note-meta"><span class="note-cat">Travel</span><span>5 min read</span></div>
+					<h3>How to embrace slow travel</h3>
+					<p>Trading checklists for immersion: routes, budgets and pacing that make every stop matter.</p>
+					<div class="note-foot"><span>Nov 2024</span><span class="soon">Coming soon</span></div>
+				</article>
+				<article class="note reveal">
+					<div class="note-meta"><span class="note-cat">Fitness</span><span>4 min read</span></div>
+					<h3>Training smarter, not just harder</h3>
+					<p>Periodisation, recovery and small habits that keep you consistent.</p>
+					<div class="note-foot"><span>Oct 2024</span><span class="soon">Coming soon</span></div>
+				</article>
+				<article class="note reveal">
+					<div class="note-meta"><span class="note-cat">Photography</span><span>3 min read</span></div>
+					<h3>Chasing golden-hour light</h3>
+					<p>Timing, framing and minimal gear to capture warmth.</p>
+					<div class="note-foot"><span>Sep 2024</span><span class="soon">Coming soon</span></div>
+				</article>
+				<article class="note reveal">
+					<div class="note-meta"><span class="note-cat">Lifestyle</span><span>6 min read</span></div>
+					<h3>Balancing work and wander</h3>
+					<p>Routines and boundaries that let you ship code on the road.</p>
+					<div class="note-foot"><span>Aug 2024</span><span class="soon">Coming soon</span></div>
+				</article>
+			</div>
+		</section>
 
-        <div class="photo-masonry">
-          <div class="masonry-item tall">
-            <img src="assests/blog/sky.JPG" alt="Mountains">
-            <div class="masonry-overlay">
-              <span class="masonry-category">Landscapes</span>
-              <h4>Golden Hour</h4>
-            </div>
-          </div>
-          <div class="masonry-item">
-            <img src="assests/blog/human.jpg" alt="Portrait">
-            <div class="masonry-overlay">
-              <span class="masonry-category">Portraits</span>
-              <h4>Human Stories</h4>
-            </div>
-          </div>
-          <div class="masonry-item">
-            <img src="assests/blog/night.jpeg" alt="Night">
-            <div class="masonry-overlay">
-              <span class="masonry-category">Night Sky</span>
-              <h4>Star Trails</h4>
-            </div>
-          </div>
-          <div class="masonry-item wide">
-            <img src="assests/blog/urban.jpg"City">
-            <div class="masonry-overlay">
-              <span class="masonry-category">Street</span>
-              <h4>Urban Vibes</h4>
-            </div>
-          </div>
-          <div class="masonry-item">
-            <img src="assests/blog/beaches.jpg" alt="Beaches">
-            <div class="masonry-overlay">
-              <span class="masonry-category">Beaches</span>
-              <h4>Sunrise shores</h4>
-            </div>
-          </div>
-          <div class="masonry-item">
-            <img src="assests/blog/aesthetics.jpg" alt="Architecture">
-            <div class="masonry-overlay">
-              <span class="masonry-category">Religious</span>
-              <h4>Rituals</h4>
-            </div>
-          </div>
-        </div>
+		<!-- ============ PLAYLIST ============ -->
+		<section id="playlist" class="section container" aria-labelledby="pl-title">
+			<div class="playlist reveal">
+				<div class="playlist-copy">
+					<span class="eyebrow">05 — On repeat</span>
+					<h2 id="pl-title" class="section-title">Vibe <em>with me.</em></h2>
+					<p class="section-sub">Music that keeps me focused while building and exploring ideas.</p>
+				</div>
+				<iframe title="Naman's Spotify playlist"
+					src="https://open.spotify.com/embed/playlist/3IpDoXyKOPgxJvUJYsagyM?utm_source=generator&amp;theme=0"
+					width="100%" height="352" frameborder="0" loading="lazy"
+					allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+			</div>
+		</section>
 
-        <div class="photo-stats-row">
-          <div class="photo-stat-item">
-            <span class="photo-stat-number">1K+</span>
-            <span class="photo-stat-label">Photos Taken</span>
-          </div>
-          <div class="photo-stat-divider"></div>
-          <div class="photo-stat-item">
-            <span class="photo-stat-number">6</span>
-            <span class="photo-stat-label">Categories</span>
-          </div>
-          <div class="photo-stat-divider"></div>
-          <div class="photo-stat-item">
-            <span class="photo-stat-number">3+</span>
-            <span class="photo-stat-label">Years Shooting</span>
-          </div>
-        </div>
-      </div>
-    </section>
+		<!-- ============ CTA ============ -->
+		<section class="section container b-cta">
+			<h2 class="contact-title">Back to <em>building?</em></h2>
+			<div class="hero-ctas">
+				<a href="index.html#work" class="btn btn-accent">See my AI work <span aria-hidden="true">→</span></a>
+				<a href="index.html#contact" class="btn btn-ghost">Get in touch</a>
+			</div>
+			<ul class="socials">
+				<li><a href="https://github.com/namannaitik34" target="_blank" rel="noopener">GitHub</a></li>
+				<li><a href="https://www.linkedin.com/in/namannaitik34" target="_blank" rel="noopener">LinkedIn</a></li>
+				<li><a href="https://www.instagram.com/naman_naitik34" target="_blank" rel="noopener">Instagram</a></li>
+				<li><a href="https://x.com/namannaitik34" target="_blank" rel="noopener">X</a></li>
+			</ul>
+		</section>
+	</main>
 
-    <!-- Articles Section -->
-    <section class="section articles-section" id="articles">
-      <div class="articles-wrapper">
-        <div class="articles-header">
-          <div class="articles-top">
-            <div>
-              <h2 class="articles-title">Latest <span class="highlight">Articles</span></h2>
-              <p class="articles-subtitle">Thoughts on building, moving, and capturing moments</p>
-            </div>
-            <a href="#" class="view-all-btn">
-              View All
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M5 12h14M12 5l7 7-7 7"/>
-              </svg>
-            </a>
-          </div>
-        </div>
+	<footer class="footer container">
+		<span>© 2026 Naman Naitik</span>
+		<span class="footer-mid">Crafted with ☕ and curiosity</span>
+		<a href="#top">Back to top ↑</a>
+	</footer>
 
-        <div class="articles-grid">
-          <article class="article-card featured">
-            <div class="article-image">
-              <img src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff?w=800&h=600&fit=crop" alt="Slow travel guide">
-              <span class="article-badge">Featured</span>
-            </div>
-            <div class="article-content">
-              <div class="article-meta">
-                <span class="category travel">Travel</span>
-                <span class="read-time">5 min read</span>
-              </div>
-              <h3>How to Embrace Slow Travel</h3>
-              <p>Trading checklists for immersion: routes, budgets, and pacing that make every stop matter.</p>
-              <div class="article-footer">
-                <span class="date">Nov 2024</span>
-                <a class="read-more" href="#">Read →</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="article-card">
-            <div class="article-image">
-              <img src="https://images.unsplash.com/photo-1509475826633-fed577a2c71b?w=800&h=600&fit=crop" alt="Training smarter">
-            </div>
-            <div class="article-content">
-              <div class="article-meta">
-                <span class="category fitness">Fitness</span>
-                <span class="read-time">4 min read</span>
-              </div>
-              <h3>Training Smarter, Not Just Harder</h3>
-              <p>Periodization, recovery, and small habits that keep you consistent.</p>
-              <div class="article-footer">
-                <span class="date">Oct 2024</span>
-                <a class="read-more" href="#">Read →</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="article-card">
-            <div class="article-image">
-              <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&h=600&fit=crop" alt="Golden hour tips">
-            </div>
-            <div class="article-content">
-              <div class="article-meta">
-                <span class="category photo">Photography</span>
-                <span class="read-time">3 min read</span>
-              </div>
-              <h3>Chasing Golden Hour Light</h3>
-              <p>Timing, framing, and minimal gear to capture warmth.</p>
-              <div class="article-footer">
-                <span class="date">Sep 2024</span>
-                <a class="read-more" href="#">Read →</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="article-card">
-            <div class="article-image">
-              <img src="https://images.unsplash.com/photo-1523475472560-d2df97ec485c?w=800&h=600&fit=crop" alt="Work-travel balance">
-            </div>
-            <div class="article-content">
-              <div class="article-meta">
-                <span class="category lifestyle">Lifestyle</span>
-                <span class="read-time">6 min read</span>
-              </div>
-              <h3>Balancing Work and Wander</h3>
-              <p>Routines and boundaries that let you ship code on the road.</p>
-              <div class="article-footer">
-                <span class="date">Aug 2024</span>
-                <a class="read-more" href="#">Read →</a>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-
-
-  <!-- Footer -->
-  <footer class="blog-footer">
-    <div class="footer-wrapper">
-      <div class="footer-main">
-        <div class="footer-brand">
-          <a href="index.html" class="footer-logo">Naitik<span>.</span></a>
-          <p class="footer-tagline">Developer by day, explorer by heart. Documenting life through code, travel, and photography.</p>
-          <div class="footer-social">
-            <a href="https://x.com/namannaitik34" class="social-link" aria-label="Twitter">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
-              </svg>
-            </a>
-            <a href="https://www.instagram.com/naman_naitik34" class="social-link" aria-label="Instagram">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <rect x="2" y="2" width="20" height="20" rx="5"/>
-                <circle cx="12" cy="12" r="4"/>
-                <circle cx="18" cy="6" r="1.5" fill="currentColor"/>
-              </svg>
-            </a>
-            <a href="https://github.com/namannaitik34" class="social-link" aria-label="GitHub">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-              </svg>
-            </a>
-            <a href="https://www.linkedin.com/in/namannaitik34" class="social-link" aria-label="LinkedIn">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
-              </svg>
-            </a>
-          </div>
-        </div>
-        
-        <div class="footer-links">
-          <div class="footer-col">
-            <h5>Explore</h5>
-            <a href="#travel">Travel Stories</a>
-            <a href="#fitness">Fitness Journey</a>
-            <a href="#photography">Photography</a>
-            <a href="#articles">Articles</a>
-          </div>
-          <div class="footer-col">
-            <h5>Quick Links</h5>
-            <a href="index.html">Portfolio</a>
-            <a href="index.html#about">About Me</a>
-            <a href="index.html#projects">Projects</a>
-            <a href="index.html#contact">Contact</a>
-          </div>
-        </div>
-      </div>
-      
-      <div class="footer-bottom">
-        <p>&copy; 2025 Naitik. Crafted with ☕ and curiosity.</p>
-        <div class="footer-bottom-links">
-          <a href="#">Privacy</a>
-          <span>•</span>
-          <a href="#">Terms</a>
-        </div>
-      </div>
-    </div>
-  </footer>
-
-  <script>
-    // Smooth scroll
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-      anchor.addEventListener('click', function (e) {
-        e.preventDefault();
-        const target = document.querySelector(this.getAttribute('href'));
-        if (target) target.scrollIntoView({ behavior: 'smooth' });
-      });
-    });
-
-    // Intersection Observer for animations
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('in-view');
-        }
-      });
-    }, { threshold: 0.1 });
-
-    document.querySelectorAll('.travel-item, .pillar, .photo-card, .article-card').forEach(el => {
-      observer.observe(el);
-    });
-
-    // Theme toggle with persistence
-    const bodyEl = document.body;
-    const themeToggle = document.querySelector('.theme-toggle');
-    const themeToggleIcon = document.querySelector('.theme-toggle-icon');
-    const themeToggleLabel = document.querySelector('.theme-toggle-label');
-    const storedTheme = localStorage.getItem('blog-theme');
-    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-    const initialTheme = storedTheme || (prefersDark ? 'dark' : 'light');
-
-    function setTheme(mode) {
-      bodyEl.setAttribute('data-theme', mode);
-      localStorage.setItem('blog-theme', mode);
-      if (themeToggleIcon) themeToggleIcon.textContent = mode === 'dark' ? '☀️' : '🌙';
-      if (themeToggleLabel) themeToggleLabel.textContent = mode === 'dark' ? 'Light' : 'Dark';
-    }
-
-    setTheme(initialTheme);
-
-    if (themeToggle) {
-      themeToggle.addEventListener('click', () => {
-        const next = bodyEl.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-        setTheme(next);
-      });
-    }
-
-    // Story Highlights - Infinite scroll with drag support
-    const highlightsWrapper = document.querySelector('.highlights-wrapper');
-    const highlightsTrack = document.querySelector('.highlights-track');
-    
-    if (highlightsWrapper && highlightsTrack) {
-      // Duplicate items for infinite scroll
-      const items = highlightsTrack.innerHTML;
-      highlightsTrack.innerHTML = items + items;
-      
-      // Drag to scroll
-      let isDown = false;
-      let startX;
-      let scrollLeft;
-      let isDragging = false;
-      
-      highlightsWrapper.addEventListener('mousedown', (e) => {
-        isDown = true;
-        isDragging = false;
-        highlightsWrapper.style.cursor = 'grabbing';
-        startX = e.pageX - highlightsWrapper.offsetLeft;
-        scrollLeft = highlightsWrapper.scrollLeft;
-      });
-      
-      highlightsWrapper.addEventListener('mouseleave', () => {
-        isDown = false;
-        highlightsWrapper.style.cursor = 'grab';
-      });
-      
-      highlightsWrapper.addEventListener('mouseup', () => {
-        isDown = false;
-        highlightsWrapper.style.cursor = 'grab';
-      });
-      
-      highlightsWrapper.addEventListener('mousemove', (e) => {
-        if (!isDown) return;
-        e.preventDefault();
-        isDragging = true;
-        const x = e.pageX - highlightsWrapper.offsetLeft;
-        const walk = (x - startX) * 2;
-        highlightsWrapper.scrollLeft = scrollLeft - walk;
-      });
-      
-      // Touch support
-      highlightsWrapper.addEventListener('touchstart', (e) => {
-        startX = e.touches[0].pageX - highlightsWrapper.offsetLeft;
-        scrollLeft = highlightsWrapper.scrollLeft;
-      }, { passive: true });
-      
-      highlightsWrapper.addEventListener('touchmove', (e) => {
-        const x = e.touches[0].pageX - highlightsWrapper.offsetLeft;
-        const walk = (x - startX) * 2;
-        highlightsWrapper.scrollLeft = scrollLeft - walk;
-      }, { passive: true });
-      
-      // Story Viewer with Navigation
-      const storyViewer = document.getElementById('storyViewer');
-      const storyImage = storyViewer.querySelector('.story-viewer-image');
-      const storyLabel = storyViewer.querySelector('.story-viewer-label');
-      const storyClose = storyViewer.querySelector('.story-close');
-      const storyBackdrop = storyViewer.querySelector('.story-viewer-backdrop');
-      const storyPrev = storyViewer.querySelector('.story-prev');
-      const storyNext = storyViewer.querySelector('.story-next');
-      const progressBar = storyViewer.querySelector('.story-progress-bar');
-      
-      // Build story data from highlight items (using data-full attribute)
-      const highlightItems = document.querySelectorAll('.highlights-track .highlight-item');
-      const stories = [];
-      const seenLabels = new Set();
-      highlightItems.forEach(item => {
-        const label = item.querySelector('.highlight-label')?.textContent || item.dataset.label;
-        if (!seenLabels.has(label)) {
-          seenLabels.add(label);
-          stories.push({
-            src: item.dataset.full,
-            label: label
-          });
-        }
-      });
-      
-      let currentStoryIndex = 0;
-      let storyTimeout;
-      
-      function updateNavButtons() {
-        storyPrev.classList.toggle('disabled', currentStoryIndex === 0);
-        storyNext.classList.toggle('disabled', currentStoryIndex === stories.length - 1);
-      }
-      
-      function resetProgress() {
-        progressBar.style.animation = 'none';
-        progressBar.offsetHeight; // Trigger reflow
-        progressBar.style.animation = 'storyProgress 5s linear forwards';
-      }
-      
-      function showStory(index) {
-        if (index < 0 || index >= stories.length) return;
-        currentStoryIndex = index;
-        storyImage.src = stories[index].src;
-        storyLabel.textContent = stories[index].label;
-        updateNavButtons();
-        resetProgress();
-        
-        // Auto advance after 5 seconds
-        clearTimeout(storyTimeout);
-        storyTimeout = setTimeout(() => {
-          if (currentStoryIndex < stories.length - 1) {
-            showStory(currentStoryIndex + 1);
-          } else {
-            closeStory();
-          }
-        }, 5000);
-      }
-      
-      function openStory(index) {
-        storyViewer.classList.add('active');
-        document.body.style.overflow = 'hidden';
-        showStory(index);
-      }
-      
-      function closeStory() {
-        storyViewer.classList.remove('active');
-        document.body.style.overflow = '';
-        clearTimeout(storyTimeout);
-        progressBar.style.animation = 'none';
-      }
-      
-      // Click on highlight items (using event delegation for duplicated items)
-      highlightsTrack.addEventListener('click', (e) => {
-        if (isDragging) {
-          isDragging = false;
-          return;
-        }
-        const item = e.target.closest('.highlight-item');
-        if (item) {
-          const clickedLabel = item.querySelector('.highlight-label')?.textContent || item.dataset.label;
-          const index = stories.findIndex(s => s.label === clickedLabel);
-          if (index !== -1) {
-            openStory(index);
-          }
-        }
-      });
-      
-      // Navigation buttons
-      storyPrev.addEventListener('click', () => {
-        if (currentStoryIndex > 0) {
-          showStory(currentStoryIndex - 1);
-        }
-      });
-      
-      storyNext.addEventListener('click', () => {
-        if (currentStoryIndex < stories.length - 1) {
-          showStory(currentStoryIndex + 1);
-        }
-      });
-      
-      storyClose.addEventListener('click', closeStory);
-      storyBackdrop.addEventListener('click', closeStory);
-      
-      // Keyboard navigation
-      document.addEventListener('keydown', (e) => {
-        if (!storyViewer.classList.contains('active')) return;
-        
-        if (e.key === 'Escape') closeStory();
-        if (e.key === 'ArrowLeft' && currentStoryIndex > 0) showStory(currentStoryIndex - 1);
-        if (e.key === 'ArrowRight' && currentStoryIndex < stories.length - 1) showStory(currentStoryIndex + 1);
-      });
-    }
-  </script>
+	<script src="blog.js"></script>
 </body>
 
 </html>
