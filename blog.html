@@ -15,6 +15,8 @@
 		rel="stylesheet">
 	<link rel="stylesheet" href="style.css">
 	<link rel="stylesheet" href="blog.css">
+	<link rel="stylesheet" href="theme.css">
+	<script>try{var t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
 
 <body>
@@ -27,10 +29,17 @@
 			<a href="#photography">Photos</a>
 			<a href="#notes">Notes</a>
 			<a href="#playlist">Playlist</a>
+			<a href="index.html">Portfolio</a>
 		</nav>
 		<div class="nav-actions">
-			<a href="index.html" class="btn btn-ghost btn-sm">← Portfolio</a>
-			<a href="index.html#contact" class="btn btn-accent btn-sm">Let's talk</a>
+			<button class="theme-toggle" type="button" aria-label="Switch theme">
+				<svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+				<svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+			</button>
+			<a href="https://drive.google.com/file/d/1goVhfGb--sym1_tHUAvxi9QstAC3y-ej/view?usp=sharing" target="_blank" rel="noopener" class="btn btn-ghost btn-sm nav-cv" aria-label="Download CV">
+				<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span>Download CV</span>
+			</a>
+			<a href="index.html#contact" class="btn btn-accent btn-sm nav-talk">Let's talk</a>
 			<button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false"
 				aria-controls="nav-links"><span></span><span></span></button>
 		</div>
@@ -276,6 +285,7 @@
 		<a href="#top">Back to top ↑</a>
 	</footer>
 
+	<script src="theme.js"></script>
 	<script src="blog.js"></script>
 </body>
 

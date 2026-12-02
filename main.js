@@ -584,7 +584,14 @@
 		off.width = off.height = G;
 		const octx = off.getContext('2d');
 		const img = octx.createImageData(G, G);
-		const BG = [13, 13, 16], CA = [255, 122, 89], CB = [79, 179, 255];
+		const CA = [255, 122, 89], CB = [79, 179, 255];
+		const isLight = () => document.documentElement.dataset.theme === 'light';
+		let BG = [13, 13, 16];
+		window.addEventListener('themechange', () => {
+			if (!net) return;
+			render();
+			renderSpark();
+		});
 
 		function sizeCanvas() {
 			const dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -595,6 +602,7 @@
 		const toPx = (v, S) => ((v + RANGE) / (2 * RANGE)) * S;
 
 		function render() {
+			BG = isLight() ? [255, 255, 255] : [13, 13, 16];
 			const S = canvas.width;
 			for (let j = 0; j < G; j++) {
 				for (let i = 0; i < G; i++) {
@@ -615,7 +623,7 @@
 			ctx.drawImage(off, 0, 0, S, S);
 
 			// axes
-			ctx.strokeStyle = 'rgba(255,255,255,0.08)';
+			ctx.strokeStyle = isLight() ? 'rgba(0,0,0,0.08)' : 'rgba(255,255,255,0.08)';
 			ctx.lineWidth = 1;
 			ctx.beginPath();
 			ctx.moveTo(S / 2, 0); ctx.lineTo(S / 2, S);
@@ -645,7 +653,7 @@
 				const y = h - 6 - (v / max) * (h - 12);
 				i ? sctx.lineTo(x, y) : sctx.moveTo(x, y);
 			});
-			sctx.strokeStyle = '#c6ff4d';
+			sctx.strokeStyle = isLight() ? '#4d7c0f' : '#c6ff4d';
 			sctx.lineWidth = 2;
 			sctx.stroke();
 		}

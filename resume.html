@@ -1,367 +1,435 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>Naitik Kumar | Online Resume</title>
+	<title>Resume — Naitik Shrivastawa</title>
+	<meta name="description" content="Resume of Naitik Shrivastawa — AI/ML engineer building LLM agents, retrieval systems and applied ML.">
+	<link rel="icon" href="assests/favicon.png" type="image/png">
+
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+	<link
+		href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap"
+		rel="stylesheet">
+	<link rel="stylesheet" href="style.css">
+	<link rel="stylesheet" href="theme.css">
+	<script>try{var t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");document.documentElement.dataset.theme=t}catch(e){}</script>
 	<style>
-		:root {
-			--bg: #0f1115;
-			--panel: #151820;
-			--text: #e9edf1;
-			--muted: #9aa4af;
-			--accent: #67d4ff;
-			--accent-2: #f1d18c;
-			--border: rgba(255, 255, 255, 0.08);
-			--shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
+		.resume {
+			width: min(980px, 100% - 32px);
+			margin: 0 auto;
+			padding: 128px 0 96px;
 		}
 
-		* {
-			box-sizing: border-box;
+		.r-head {
+			display: flex;
+			flex-wrap: wrap;
+			justify-content: space-between;
+			align-items: flex-end;
+			gap: 24px;
+			padding-bottom: 32px;
+			border-bottom: 1px solid var(--line-2);
+		}
+
+		.r-name {
+			margin: 14px 0 0;
+			font-size: clamp(2.4rem, 6vw, 4rem);
+			font-weight: 600;
+			letter-spacing: -0.04em;
+			line-height: 1;
+		}
+
+		.r-name em {
+			font-family: var(--serif);
+			font-weight: 400;
+			font-style: italic;
+			color: var(--accent);
+		}
+
+		.r-role {
+			margin-top: 12px;
+			color: var(--muted);
+			font-size: 1.05rem;
+		}
+
+		.r-contact {
+			list-style: none;
 			margin: 0;
 			padding: 0;
+			display: grid;
+			gap: 6px;
+			font-family: var(--mono);
+			font-size: 13px;
+			text-align: right;
 		}
 
-		body {
-			font-family: "Manrope", sans-serif;
-			background: radial-gradient(1200px 600px at 10% -10%, rgba(103, 212, 255, 0.18), transparent 60%),
-						radial-gradient(900px 500px at 110% 10%, rgba(241, 209, 140, 0.12), transparent 55%),
-						var(--bg);
-			color: var(--text);
-			line-height: 1.6;
-			padding: 48px 24px;
+		.r-contact a {
+			color: var(--muted);
+			transition: color 200ms;
 		}
 
-		.resume {
-			max-width: 1100px;
-			margin: 0 auto;
-			background: var(--panel);
-			border-radius: 20px;
-			border: 1px solid var(--border);
-			box-shadow: var(--shadow);
-			overflow: hidden;
-		}
-
-		.resume-header {
-			padding: 36px 42px 24px;
-			border-bottom: 1px solid var(--border);
-			display: flex;
-			flex-wrap: wrap;
-			align-items: center;
-			justify-content: space-between;
-			gap: 20px;
-		}
-
-		.name {
-			font-family: "Space Grotesk", sans-serif;
-			font-size: clamp(2rem, 3.5vw, 3rem);
-			font-weight: 700;
-			letter-spacing: -0.5px;
-		}
-
-		.role {
+		.r-contact a:hover {
 			color: var(--accent);
-			font-size: 1.05rem;
+		}
+
+		.r-section {
+			display: grid;
+			grid-template-columns: 180px 1fr;
+			gap: 28px;
+			padding: 36px 0;
+			border-bottom: 1px solid var(--line);
+		}
+
+		.r-section > h2 {
+			margin: 0;
+			font-family: var(--mono);
+			font-size: 12px;
 			font-weight: 500;
-		}
-
-		.meta {
-			display: flex;
-			gap: 16px;
-			flex-wrap: wrap;
-			color: var(--muted);
-			font-size: 0.95rem;
-		}
-
-		.resume-body {
-			display: grid;
-			grid-template-columns: 1.05fr 2.1fr;
-		}
-
-		.sidebar {
-			padding: 32px 36px 40px;
-			border-right: 1px solid var(--border);
-			background: rgba(10, 12, 16, 0.5);
-		}
-
-		.main {
-			padding: 32px 40px 40px;
-		}
-
-		h2 {
-			font-family: "Space Grotesk", sans-serif;
-			font-size: 1.1rem;
-			letter-spacing: 1.2px;
+			letter-spacing: 0.08em;
 			text-transform: uppercase;
-			margin: 28px 0 14px;
-			color: var(--accent-2);
+			color: var(--accent);
+			padding-top: 4px;
 		}
 
-		.section:first-child h2 {
-			margin-top: 0;
+		.r-summary {
+			margin: 0;
+			font-size: 1.08rem;
+			line-height: 1.7;
 		}
 
-		.summary {
-			color: var(--muted);
-			font-size: 1rem;
+		.r-summary b {
+			font-weight: 500;
+			color: var(--accent);
 		}
 
-		.contact-list,
-		.skills-list,
-		.tools-list {
-			list-style: none;
+		.r-skills {
+			margin: 0;
 			display: grid;
-			gap: 10px;
+			gap: 14px;
+		}
+
+		.r-skills div {
+			display: grid;
+			grid-template-columns: 150px 1fr;
+			gap: 16px;
+		}
+
+		.r-skills dt {
 			color: var(--muted);
-			font-size: 0.95rem;
+			font-size: 14px;
+			padding-top: 4px;
 		}
 
-		.contact-list a {
-			color: var(--text);
-			text-decoration: none;
+		.r-skills dd {
+			margin: 0;
+			display: flex;
+			flex-wrap: wrap;
+			gap: 6px;
+		}
+
+		.r-skills dd span {
+			font-family: var(--mono);
+			font-size: 12px;
+			padding: 4px 10px;
+			border-radius: 999px;
+			border: 1px solid var(--line-2);
+			background: var(--bg-2);
+		}
+
+		.r-item {
+			padding: 20px 22px;
+			border: 1px solid var(--line);
+			border-radius: var(--radius-sm);
+			background: var(--bg-2);
+		}
+
+		.r-item + .r-item {
+			margin-top: 12px;
+		}
+
+		.r-item-head {
+			display: flex;
+			justify-content: space-between;
+			flex-wrap: wrap;
+			gap: 4px 16px;
+			align-items: baseline;
+		}
+
+		.r-item h3 {
+			margin: 0;
+			font-size: 1.05rem;
+			font-weight: 600;
+		}
+
+		.r-item h3 span {
+			color: var(--muted);
+			font-weight: 400;
+		}
+
+		.r-item h3 a {
 			border-bottom: 1px solid transparent;
-			transition: border-color 0.2s ease;
+			transition: border-color 200ms, color 200ms;
 		}
 
-		.contact-list a:hover {
+		.r-item h3 a:hover {
+			color: var(--accent);
 			border-color: var(--accent);
 		}
 
-		.tag-grid {
+		.r-meta {
+			font-family: var(--mono);
+			font-size: 12px;
+			color: var(--dim);
+		}
+
+		.r-item ul {
+			margin: 10px 0 0;
+			padding-left: 18px;
+			color: var(--muted);
+			font-size: 15px;
+			display: grid;
+			gap: 6px;
+		}
+
+		.r-item > p {
+			margin: 8px 0 0;
+			color: var(--muted);
+			font-size: 15px;
+		}
+
+		.r-actions {
 			display: flex;
 			flex-wrap: wrap;
 			gap: 10px;
+			margin-top: 40px;
 		}
 
-		.tag {
-			padding: 6px 10px;
-			border-radius: 999px;
-			border: 1px solid var(--border);
-			font-size: 0.85rem;
-			color: var(--muted);
-			background: rgba(255, 255, 255, 0.03);
-		}
+		@media (max-width: 720px) {
+			.resume {
+				padding-top: 108px;
+			}
 
-		.experience-item {
-			padding: 16px 18px;
-			border-radius: 12px;
-			border: 1px solid var(--border);
-			margin-bottom: 16px;
-			background: rgba(255, 255, 255, 0.02);
-		}
+			.r-contact {
+				text-align: left;
+			}
 
-		.experience-header {
-			display: flex;
-			justify-content: space-between;
-			gap: 16px;
-			flex-wrap: wrap;
-		}
-
-		.experience-role {
-			font-weight: 600;
-			font-family: "Space Grotesk", sans-serif;
-			font-size: 1.05rem;
-		}
-
-		.experience-company {
-			color: var(--muted);
-			font-size: 0.95rem;
-		}
-
-		.experience-date {
-			color: var(--muted);
-			font-size: 0.9rem;
-		}
-
-		.experience-tasks {
-			margin-top: 12px;
-			padding-left: 18px;
-			color: var(--muted);
-			font-size: 0.95rem;
-			display: grid;
-			gap: 8px;
-		}
-
-		.projects {
-			display: grid;
-			gap: 12px;
-		}
-
-		.project {
-			padding: 14px 16px;
-			border: 1px solid var(--border);
-			border-radius: 10px;
-			background: rgba(255, 255, 255, 0.02);
-		}
-
-		.project-title {
-			font-weight: 600;
-			margin-bottom: 6px;
-		}
-
-		.project-desc {
-			color: var(--muted);
-			font-size: 0.95rem;
-		}
-
-		@media (max-width: 900px) {
-			.resume-body {
+			.r-section,
+			.r-skills div {
 				grid-template-columns: 1fr;
+				gap: 12px;
 			}
 
-			.sidebar {
-				border-right: none;
-				border-bottom: 1px solid var(--border);
+			.r-skills div {
+				gap: 8px;
 			}
 		}
 
-		@media (max-width: 600px) {
-			body {
-				padding: 24px 16px;
+		@media print {
+			.nav,
+			.r-actions,
+			body::before {
+				display: none !important;
 			}
 
-			.resume-header,
-			.sidebar,
-			.main {
-				padding-left: 20px;
-				padding-right: 20px;
+			:root,
+			:root[data-theme] {
+				--bg: #fff;
+				--bg-2: #fff;
+				--line: #ddd;
+				--line-2: #ccc;
+				--text: #111;
+				--muted: #444;
+				--dim: #666;
+				--accent: #3f6212;
+			}
+
+			.resume {
+				padding: 0;
+				width: 100%;
+			}
+
+			.r-section,
+			.r-item {
+				break-inside: avoid;
 			}
 		}
 	</style>
 </head>
+
 <body>
-	<div class="resume">
-		<header class="resume-header">
+	<!-- ============ NAV ============ -->
+	<header class="nav" id="nav">
+		<a href="index.html" class="nav-brand"><span class="brand-dot"></span>naitik</a>
+		<nav class="nav-links" id="nav-links" aria-label="Resume navigation">
+			<a href="#summary">Summary</a>
+			<a href="#skills">Skills</a>
+			<a href="#projects">Projects</a>
+			<a href="#experience">Experience</a>
+			<a href="index.html">Portfolio</a>
+			<a href="blog.html">Blog</a>
+		</nav>
+		<div class="nav-actions">
+			<button class="theme-toggle" type="button" aria-label="Switch theme">
+				<svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+				<svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+			</button>
+			<a href="https://drive.google.com/file/d/1goVhfGb--sym1_tHUAvxi9QstAC3y-ej/view?usp=sharing" target="_blank" rel="noopener" class="btn btn-accent btn-sm nav-cv" aria-label="Download CV">
+				<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span>Download CV</span>
+			</a>
+			<button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false"
+				aria-controls="nav-links"><span></span><span></span></button>
+		</div>
+	</header>
+
+	<main class="resume" id="top">
+		<header class="r-head">
 			<div>
-				<div class="name">Naitik Shrivastawa</div>
-				<div class="role">Full-Stack Developer</div>
+				<div class="status-pill"><span class="pulse"></span>Open to AI/ML roles &amp; remote work</div>
+				<h1 class="r-name">Naitik <em>Shrivastawa</em></h1>
+				<p class="r-role">AI/ML Engineer · LLM agents, RAG &amp; applied ML · India</p>
 			</div>
-			<div class="meta">
-				<span>Open to freelance & remote work</span>
-				<span>Based in India</span>
-			</div>
+			<ul class="r-contact">
+				<li><a href="mailto:namannaitik34@gmail.com">Email ↗</a></li>
+				<li><a href="https://github.com/namannaitik34" target="_blank" rel="noopener">GitHub ↗</a></li>
+				<li><a href="https://linkedin.com/in/namannaitik34" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+				<li><a href="index.html">Portfolio ↗</a></li>
+			</ul>
 		</header>
 
-		<div class="resume-body">
-			<aside class="sidebar">
-				<section class="section">
-					<h2>Contact</h2>
-					<ul class="contact-list">
-						<li>email: <a href="mailto:namannaitik34@gmail.com">namannaitik34@gmail.com</a></li>
-						<li>github: <a href="https://github.com/namannaitik34" target="_blank">github.com/namannaitik34</a></li>
-						<li>linkedin: <a href="https://linkedin.com/in/namannaitik34" target="_blank">linkedin.com/in/namannaitik34</a></li>
-					</ul>
-				</section>
+		<section class="r-section" id="summary">
+			<h2>Summary</h2>
+			<p class="r-summary">AI/ML engineer building <b>LLM agents</b>, <b>retrieval (RAG) pipelines</b> and
+				<b>applied machine learning</b> systems — from model evaluation to the production product around them.
+				Background in full-stack engineering, so I ship end to end: model, API and interface.</p>
+		</section>
 
-				<section class="section">
-					<h2>Skills</h2>
-					<div class="tag-grid">
-						<span class="tag">TypeScript</span>
-						<span class="tag">React</span>
-						<span class="tag">Next.js</span>
-						<span class="tag">Node.js</span>
-						<span class="tag">REST APIs</span>
-						<span class="tag">MongoDB</span>
-						<span class="tag">PostgreSQL</span>
-						<span class="tag">Python</span>
-						<span class="tag">TensorFlow</span>
-						<span class="tag">PyTorch</span>
-						<span class="tag">scikit-learn</span>
+		<section class="r-section" id="skills">
+			<h2>Skills</h2>
+			<dl class="r-skills">
+				<div><dt>Machine learning</dt><dd><span>Python</span><span>PyTorch</span><span>TensorFlow</span><span>scikit-learn</span><span>Model evaluation</span></dd></div>
+				<div><dt>LLMs &amp; agents</dt><dd><span>LLM agents</span><span>RAG</span><span>Prompt engineering</span><span>Tool use</span><span>Human-in-the-loop</span><span>Speech-to-text</span></dd></div>
+				<div><dt>Data &amp; cloud</dt><dd><span>PostgreSQL</span><span>MongoDB</span><span>Azure</span><span>AWS</span><span>Docker</span><span>Firebase</span><span>Vercel</span><span>CI/CD</span></dd></div>
+				<div><dt>Product</dt><dd><span>TypeScript</span><span>React</span><span>Next.js</span><span>Node.js</span><span>REST APIs</span><span>Django</span><span>Flask</span></dd></div>
+				<div><dt>Tools</dt><dd><span>Git</span><span>Render</span><span>Figma</span><span>Jira</span></dd></div>
+			</dl>
+		</section>
+
+		<section class="r-section" id="projects">
+			<h2>Projects</h2>
+			<div>
+				<article class="r-item">
+					<div class="r-item-head">
+						<h3><a href="https://oscar.eastasia.cloudapp.azure.com" target="_blank" rel="noopener">Oscar</a> <span>· AI meeting agent</span></h3>
+						<span class="r-meta">LLM agent · speech · Azure</span>
 					</div>
-				</section>
-
-				<section class="section">
-					<h2>Tools</h2>
-					<ul class="tools-list">
-						<li>Vercel, Firebase, Render</li>
-						<li>Git, CI/CD</li>
-						<li>Figma, Jira</li>
+					<ul>
+						<li>Agent that joins Google Meet, Zoom or Teams on the user's behalf and answers only from their notes.</li>
+						<li>Rule-based limits with human-in-the-loop approval over Discord (Approve / Reject / Reply).</li>
+						<li>Produces minutes with decisions and owners, a personal summary, full transcript and a follow-up email draft.</li>
 					</ul>
-				</section>
-			</aside>
-
-			<main class="main">
-				<section class="section">
-					<h2>Summary</h2>
-					<p class="summary">
-						Full-stack developer focused on building fast, scalable web products with clean UI, solid architecture, and measurable outcomes. Experienced in shipping production apps, optimizing for SEO, and collaborating directly with clients.
-					</p>
-				</section>
-
-				<section class="section">
-					<h2>Experience</h2>
-
-					<article class="experience-item">
-						<div class="experience-header">
-							<div>
-								<div class="experience-role">Freelancer | Full-Stack Developer</div>
-								<div class="experience-company">Independent</div>
-							</div>
-							<div class="experience-date">March 2023 - Present</div>
-						</div>
-						<ul class="experience-tasks">
-							<li>Built full stack web applications using TypeScript, React, Next.js, and Node.js, delivering fast, SEO-optimized, and scalable solutions.</li>
-							<li>Designed clean, responsive UIs and implemented server-side rendering (SSR) and API routes using Next.js.</li>
-							<li>Developed secure REST APIs and backend services with Node.js and integrated MongoDB/PostgreSQL databases.</li>
-							<li>Deployed applications on Vercel, Firebase, and Render, ensuring smooth CI/CD workflows and uptime.</li>
-							<li>Collaborated directly with clients, translating requirements into user-centric, production-ready applications.</li>
-						</ul>
-					</article>
-
-					<article class="experience-item">
-						<div class="experience-header">
-							<div>
-								<div class="experience-role">Freelance | AI Training (Code Quality & Debugging Focus)</div>
-								<div class="experience-company">Outlier Technology</div>
-							</div>
-							<div class="experience-date">March 2025 - May 2025</div>
-						</div>
-						<ul class="experience-tasks">
-							<li>Evaluated model results using accuracy, precision, recall, and other key metrics.</li>
-							<li>Ran multiple training iterations to optimize performance and reduce errors.</li>
-							<li>Built and tested use-cases using ChatGPT, Gemini, and other generative AI models.</li>
-							<li>Used libraries like TensorFlow, scikit-learn, and PyTorch for model development.</li>
-						</ul>
-					</article>
-
-					<article class="experience-item">
-						<div class="experience-header">
-							<div>
-								<div class="experience-role">Co-Founder | Administrative Assistance</div>
-								<div class="experience-company">Greetree</div>
-							</div>
-							<div class="experience-date">Aug 2023 - Present</div>
-						</div>
-						<ul class="experience-tasks">
-							<li>Led the imaginative direction and branding strategy for the firm, implementing a robust and unified brand across all mediums.</li>
-							<li>Managed the design team around conceptualizing and implementing visually engaging assets, such as digital media, print materials, and marketing campaigns.</li>
-							<li>Worked with cross-functional teams to ensure design solutions meet business objectives and project requirements.</li>
-						</ul>
-					</article>
-				</section>
-
-				<section class="section">
-					<h2>Selected Projects</h2>
-					<div class="projects">
-						<div class="project">
-							<div class="project-title">Mocktopus</div>
-							<div class="project-desc">AI chatbot with personality switching built on React and Node.js.</div>
-						</div>
-						<div class="project">
-							<div class="project-title">DataLens</div>
-							<div class="project-desc">Analytics dashboard with modern data visualization workflows.</div>
-						</div>
-						<div class="project">
-							<div class="project-title">BuildMyCV</div>
-							<div class="project-desc">AI-powered resume builder with smart suggestions and export.</div>
-						</div>
+				</article>
+				<article class="r-item">
+					<div class="r-item-head">
+						<h3><a href="https://studio--buildmycv-x7de6.us-central1.hosted.app/" target="_blank" rel="noopener">BuildMyCV</a> <span>· AI resume builder</span></h3>
+						<span class="r-meta">NLP · Gen AI · Next.js · Firebase</span>
 					</div>
-				</section>
-			</main>
+					<p>Live ATS compatibility scoring, keyword-match analysis against job titles, and job matching.</p>
+				</article>
+				<article class="r-item">
+					<div class="r-item-head">
+						<h3><a href="https://mocktopus-pearl.vercel.app/" target="_blank" rel="noopener">Mocktopus</a> <span>· LLM chatbot</span></h3>
+						<span class="r-meta">LLM · prompting · React · Node.js</span>
+					</div>
+					<p>Chatbot with switchable, prompt-engineered personalities.</p>
+				</article>
+				<article class="r-item">
+					<div class="r-item-head">
+						<h3><a href="https://datalens-nine.vercel.app/" target="_blank" rel="noopener">DataLens</a> <span>· analytics workspace</span></h3>
+						<span class="r-meta">Data viz · D3.js · React</span>
+					</div>
+					<p>Explore datasets and build dashboards in the browser.</p>
+				</article>
+				<article class="r-item">
+					<div class="r-item-head">
+						<h3><a href="index.html#playground">ML Playground</a> <span>· neural net from scratch</span></h3>
+						<span class="r-meta">JavaScript · backprop · Adam</span>
+					</div>
+					<p>Multilayer perceptron with backpropagation and the Adam optimiser in plain JavaScript, training live in the browser.</p>
+				</article>
+			</div>
+		</section>
+
+		<section class="r-section" id="experience">
+			<h2>Experience</h2>
+			<div>
+				<article class="r-item">
+					<div class="r-item-head">
+						<h3>AI Training — Code Quality &amp; Debugging <span>· Outlier</span></h3>
+						<span class="r-meta">Mar 2025 — May 2025</span>
+					</div>
+					<ul>
+						<li>Evaluated model results using accuracy, precision, recall and other key metrics.</li>
+						<li>Ran multiple training iterations to improve performance and reduce errors.</li>
+						<li>Built and tested use cases with ChatGPT, Gemini and other generative AI models.</li>
+						<li>Used TensorFlow, scikit-learn and PyTorch for model development.</li>
+					</ul>
+				</article>
+				<article class="r-item">
+					<div class="r-item-head">
+						<h3>Freelance Full-Stack Developer <span>· Independent</span></h3>
+						<span class="r-meta">Mar 2023 — Present</span>
+					</div>
+					<ul>
+						<li>Built and deployed production web apps with TypeScript, React, Next.js and Node.js (SSR, API routes).</li>
+						<li>Developed secure REST APIs with MongoDB/PostgreSQL; CI/CD on Vercel, Firebase and Render.</li>
+						<li>Worked directly with clients including OrthoSaathi, KashiPatent and ARP Electric.</li>
+					</ul>
+				</article>
+				<article class="r-item">
+					<div class="r-item-head">
+						<h3>Co-Founder <span>· Greetree</span></h3>
+						<span class="r-meta">Aug 2023 — Present</span>
+					</div>
+					<ul>
+						<li>Led creative direction and brand strategy across all mediums.</li>
+						<li>Managed the design team and worked with cross-functional teams to meet business goals.</li>
+					</ul>
+				</article>
+			</div>
+		</section>
+
+		<div class="r-actions">
+			<a class="btn btn-accent" href="https://drive.google.com/file/d/1goVhfGb--sym1_tHUAvxi9QstAC3y-ej/view?usp=sharing"
+				target="_blank" rel="noopener">Download CV ↓</a>
+			<button class="btn btn-ghost" type="button" onclick="window.print()">Print this page</button>
+			<a class="btn btn-ghost" href="index.html#contact">Get in touch</a>
 		</div>
-	</div>
+	</main>
+
+	<script src="theme.js"></script>
+	<script>
+		(function () {
+			var nav = document.getElementById('nav');
+			var links = document.getElementById('nav-links');
+			var toggle = nav.querySelector('.nav-toggle');
+			var onScroll = function () { nav.classList.toggle('scrolled', window.scrollY > 20); };
+			onScroll();
+			window.addEventListener('scroll', onScroll, { passive: true });
+			toggle.addEventListener('click', function () {
+				var open = toggle.getAttribute('aria-expanded') === 'true';
+				toggle.setAttribute('aria-expanded', String(!open));
+				links.classList.toggle('open', !open);
+			});
+			links.addEventListener('click', function (e) {
+				if (e.target.closest('a')) {
+					toggle.setAttribute('aria-expanded', 'false');
+					links.classList.remove('open');
+				}
+			});
+		})();
+	</script>
 </body>
+
 </html>
