@@ -985,6 +985,54 @@ em {
 	grid-column: span 1;
 }
 
+/* featured project: full row, art beside the text */
+.card.wide {
+	grid-column: 1 / -1;
+	flex-direction: row;
+}
+
+.card.wide .card-art {
+	flex: 0 0 56%;
+	aspect-ratio: 16 / 9;
+	border-bottom: 0;
+	border-right: 1px solid var(--line);
+}
+
+.card.wide .card-body {
+	justify-content: center;
+	padding: 28px 32px;
+}
+
+.card.wide h3 {
+	font-size: 28px;
+}
+
+/* the wide art renders larger, so scale its labels down to match the other cards */
+.card.wide .card-art .tx-hi {
+	font-size: 11px;
+}
+
+.card.wide .card-art .tx,
+.card.wide .card-art .t-ink {
+	font-size: 8.5px;
+}
+
+@media (max-width: 720px) {
+	.card.wide {
+		flex-direction: column;
+	}
+
+	.card.wide .card-art {
+		flex: none;
+		border-right: 0;
+		border-bottom: 1px solid var(--line);
+	}
+
+	.card.wide .card-body {
+		padding: 20px 22px 22px;
+	}
+}
+
 /* generated project art — one visual language for every card */
 .card-art {
 	aspect-ratio: 16 / 10;
