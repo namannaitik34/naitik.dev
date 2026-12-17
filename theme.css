@@ -92,7 +92,7 @@ html.theme-anim *::after {
 	--text: #111114;
 	--muted: #5c5c66;
 	--dim: #8a8a94;
-	--accent: #4d7c0f;
+	--accent: #c2410c;
 	--accent-ink: #ffffff;
 	--violet: #6d5dfc;
 	color-scheme: light;
@@ -113,8 +113,8 @@ html.theme-anim *::after {
 	--text: #ededf0;
 	--muted: #8e8e99;
 	--dim: #5d5d68;
-	--accent: #c6ff4d;
-	--accent-ink: #0b0d05;
+	--accent: #ff5610;
+	--accent-ink: #140600;
 	--violet: #9b8cff;
 	color: var(--text);
 }
@@ -164,7 +164,7 @@ html.theme-anim *::after {
 
 [data-theme="light"] .ai-fab {
 	background: rgba(255, 255, 255, 0.92);
-	border-color: rgba(77, 124, 15, 0.45);
+	border-color: rgba(194, 65, 12, 0.45);
 	box-shadow: 0 10px 40px -12px rgba(0, 0, 0, 0.25);
 }
 
@@ -229,12 +229,12 @@ html.theme-anim *::after {
 }
 
 [data-theme="light"] .avatar.oscar {
-	box-shadow: 0 0 0 3px rgba(77, 124, 15, 0.18);
+	box-shadow: 0 0 0 3px rgba(194, 65, 12, 0.18);
 }
 
 [data-theme="light"] .msg.oscar .bubble {
-	background: rgba(77, 124, 15, 0.08);
-	border-color: rgba(77, 124, 15, 0.3);
+	background: rgba(194, 65, 12, 0.08);
+	border-color: rgba(194, 65, 12, 0.3);
 }
 
 [data-theme="light"] .discord-card {
@@ -253,7 +253,7 @@ html.theme-anim *::after {
 /* project card illustrations */
 [data-theme="light"] .card-art {
 	background:
-		radial-gradient(260px 160px at 85% 0%, rgba(77, 124, 15, 0.08), transparent 70%),
+		radial-gradient(260px 160px at 85% 0%, rgba(194, 65, 12, 0.08), transparent 70%),
 		radial-gradient(rgba(0, 0, 0, 0.08) 1px, transparent 1.2px) 0 0 / 18px 18px,
 		#fbfbf9;
 }
@@ -288,8 +288,8 @@ html.theme-anim *::after {
 }
 
 [data-theme="light"] .card-art .bub-ac {
-	fill: rgba(77, 124, 15, 0.08);
-	stroke: rgba(77, 124, 15, 0.45);
+	fill: rgba(194, 65, 12, 0.08);
+	stroke: rgba(194, 65, 12, 0.45);
 }
 
 [data-theme="light"] .card-art .ring {
@@ -301,7 +301,7 @@ html.theme-anim *::after {
 }
 
 [data-theme="light"] .card-art .pin-halo {
-	fill: rgba(77, 124, 15, 0.14);
+	fill: rgba(194, 65, 12, 0.14);
 }
 
 [data-theme="light"] .card-art .hole {
@@ -318,7 +318,7 @@ html.theme-anim *::after {
 }
 
 [data-theme="light"] .card-art .slot.free {
-	fill: rgba(77, 124, 15, 0.07);
+	fill: rgba(194, 65, 12, 0.07);
 }
 
 /* playground */

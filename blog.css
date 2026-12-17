@@ -96,7 +96,7 @@ figure {
 	bottom: 0;
 	width: 50%;
 	height: 44%;
-	border-color: rgba(198, 255, 77, 0.4);
+	border-color: rgba(255, 86, 16, 0.4);
 }
 
 /* ---------- highlights ---------- */
@@ -433,7 +433,7 @@ figure {
 	flex-direction: column;
 	gap: 6px;
 	background:
-		radial-gradient(400px 200px at 100% 0%, rgba(198, 255, 77, 0.07), transparent 70%),
+		radial-gradient(400px 200px at 100% 0%, rgba(255, 86, 16, 0.07), transparent 70%),
 		var(--bg-2);
 }
 
@@ -597,7 +597,7 @@ figure {
 
 .ride-end {
 	fill: var(--accent);
-	stroke: rgba(198, 255, 77, 0.25);
+	stroke: rgba(255, 86, 16, 0.25);
 	stroke-width: 8;
 }
 

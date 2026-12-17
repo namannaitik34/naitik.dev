@@ -180,8 +180,8 @@
 				const tx = a.x + (b.x - a.x) * Math.max(0, p.t - 0.12);
 				const ty = a.y + (b.y - a.y) * Math.max(0, p.t - 0.12);
 				const g = ctx.createLinearGradient(tx, ty, x, y);
-				g.addColorStop(0, 'rgba(198,255,77,0)');
-				g.addColorStop(1, 'rgba(198,255,77,0.9)');
+				g.addColorStop(0, 'rgba(255, 86, 16,0)');
+				g.addColorStop(1, 'rgba(255, 86, 16,0.9)');
 				ctx.strokeStyle = g;
 				ctx.lineWidth = 1.6;
 				ctx.beginPath();
@@ -199,12 +199,12 @@
 					n.glow *= 0.94;
 					const r = 3.2 + n.glow * 3;
 					if (n.glow > 0.05) {
-						ctx.fillStyle = `rgba(198,255,77,${n.glow * 0.18})`;
+						ctx.fillStyle = `rgba(255, 86, 16,${n.glow * 0.18})`;
 						ctx.beginPath();
 						ctx.arc(p.x, p.y, r + 10 * n.glow, 0, Math.PI * 2);
 						ctx.fill();
 					}
-					ctx.fillStyle = n.glow > 0.05 ? `rgba(198,255,77,${0.5 + n.glow * 0.5})` : 'rgba(255,255,255,0.35)';
+					ctx.fillStyle = n.glow > 0.05 ? `rgba(255, 86, 16,${0.5 + n.glow * 0.5})` : 'rgba(255,255,255,0.35)';
 					ctx.beginPath();
 					ctx.arc(p.x, p.y, r, 0, Math.PI * 2);
 					ctx.fill();
@@ -653,7 +653,7 @@
 				const y = h - 6 - (v / max) * (h - 12);
 				i ? sctx.lineTo(x, y) : sctx.moveTo(x, y);
 			});
-			sctx.strokeStyle = isLight() ? '#4d7c0f' : '#c6ff4d';
+			sctx.strokeStyle = isLight() ? '#c2410c' : '#ff5610';
 			sctx.lineWidth = 2;
 			sctx.stroke();
 		}
