@@ -799,3 +799,74 @@ a.hire-opt:hover {
 	}
 
 }
+
+/* ---------- mobile: floating Hire me (bottom-left), a twin of Ask my AI (bottom-right) ---------- */
+.hire-fab {
+	display: none;
+}
+
+@media (max-width: 1023px) {
+	/* same recipe as .ai-fab in style.css, mirrored to the left */
+	.hire-fab {
+		position: fixed;
+		left: 20px;
+		bottom: 18px;
+		z-index: 60;
+		display: flex;
+		align-items: center;
+		gap: 8px;
+		padding: 13px 18px;
+		border-radius: 999px;
+		border: 1px solid rgba(255, 86, 16, 0.4);
+		background: rgba(17, 17, 20, 0.85);
+		backdrop-filter: blur(12px);
+		-webkit-backdrop-filter: blur(12px);
+		color: var(--text);
+		font-size: 14px;
+		font-weight: 500;
+		box-shadow: 0 10px 40px -10px rgba(255, 86, 16, 0.35);
+		transition: transform 250ms var(--ease);
+	}
+
+	.hire-fab:hover {
+		transform: translateY(-2px);
+	}
+
+	.hire-fab svg {
+		width: 15px;
+		height: 15px;
+		fill: none;
+		stroke: var(--accent);
+		stroke-width: 2;
+		stroke-linecap: round;
+		stroke-linejoin: round;
+	}
+
+	[data-theme="light"] .hire-fab {
+		background: rgba(255, 255, 255, 0.92);
+		border-color: rgba(194, 65, 12, 0.45);
+		box-shadow: 0 10px 40px -12px rgba(0, 0, 0, 0.25);
+	}
+
+	/* tablets: both show their label at one shared width */
+	.hire-fab,
+	.ai-fab {
+		box-sizing: border-box;
+		width: 132px;
+		justify-content: center;
+	}
+}
+
+/* phones: Ask my AI is an icon-only circle; Hire me becomes the exact same circle */
+@media (max-width: 720px) {
+	.hire-fab,
+	.ai-fab {
+		width: 50px;
+		height: 50px;
+		padding: 0;
+	}
+
+	.hire-fab span {
+		display: none;
+	}
+}
