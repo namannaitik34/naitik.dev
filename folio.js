@@ -83,6 +83,70 @@
 		});
 	}
 
+	/* ---------- Hire me pop-up ---------- */
+	var hire = document.getElementById('hire');
+	if (hire && typeof hire.showModal === 'function') {
+		var openHire = function () {
+			if (!hire.open) hire.showModal();
+		};
+		var closeHire = function () {
+			hire.close();
+		};
+
+		document.addEventListener('click', function (e) {
+			if (e.target.closest('[data-hire]')) {
+				e.preventDefault();
+				openHire();
+			} else if (e.target.closest('[data-hire-close]')) {
+				closeHire();
+			}
+		});
+
+		// a click on the dimmed backdrop (outside the box) closes it
+		hire.addEventListener('click', function (e) {
+			if (e.target === hire) closeHire();
+		});
+
+		// keep the URL tidy once a visitor arriving via #hire closes it
+		hire.addEventListener('close', function () {
+			if (location.hash === '#hire') history.replaceState(null, '', location.pathname + location.search);
+		});
+
+		hire.querySelectorAll('[data-copy]').forEach(function (btn) {
+			btn.addEventListener('click', function () {
+				var text = btn.getAttribute('data-copy');
+				var done = function () {
+					btn.textContent = 'Copied';
+					setTimeout(function () { btn.textContent = 'Copy'; }, 1600);
+				};
+				if (navigator.clipboard && window.isSecureContext) {
+					navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text); done(); });
+				} else {
+					fallbackCopy(text);
+					done();
+				}
+			});
+		});
+
+		// links like blog.html → index.html#hire open it straight away
+		if (location.hash === '#hire') openHire();
+		window.addEventListener('hashchange', function () {
+			if (location.hash === '#hire') openHire();
+		});
+	}
+
+	function fallbackCopy(text) {
+		var ta = document.createElement('textarea');
+		ta.value = text;
+		ta.setAttribute('readonly', '');
+		ta.style.position = 'fixed';
+		ta.style.opacity = '0';
+		document.body.appendChild(ta);
+		ta.select();
+		try { document.execCommand('copy'); } catch (err) {}
+		ta.remove();
+	}
+
 	/* ---------- IST clock ---------- */
 	var clock = document.getElementById('side-clock');
 	if (clock) {

@@ -43,7 +43,7 @@
 				<p class="hero-sub">AI/ML engineer &amp; full-stack developer. I design and ship LLM-powered products end to end —
 					agents, retrieval, models, and the fast web apps wrapped around them.</p>
 				<div class="hero-ctas">
-					<a href="#work" class="btn btn-accent">See work <span aria-hidden="true">→</span></a>
+					<button type="button" class="btn btn-accent" data-hire>Hire me <span aria-hidden="true">→</span></button>
 					<button class="btn btn-ghost ask-ai-trigger" type="button"><span class="spark">✦</span> Ask my AI</button>
 				</div>
 			</div>
@@ -64,7 +64,7 @@
 					<span>India · IST</span>
 					<time id="side-clock" aria-live="off">--:--:--</time>
 				</div>
-				<a href="#contact" class="side-talk">Let's talk <span aria-hidden="true">→</span></a>
+				<button type="button" class="side-talk" data-hire>Hire me <span aria-hidden="true">→</span></button>
 			</div>
 
 			<button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false"
@@ -624,6 +624,37 @@
 			</footer>
 		</main>
 	</div>
+
+	<!-- ============ HIRE ME ============ -->
+	<dialog class="hire" id="hire" aria-labelledby="hire-title">
+		<div class="hire-box">
+			<button type="button" class="hire-close" data-hire-close aria-label="Close">✕</button>
+			<span class="eyebrow">Hire me</span>
+			<h2 id="hire-title" class="hire-title">Let's build <em>something.</em></h2>
+			<p class="hire-sub">AI agents, ML features or a full product. Pick whichever is easier for you.</p>
+
+			<a class="hire-opt" href="https://www.upwork.com/freelancers/~014d452819a80cc1ec" target="_blank" rel="noopener">
+				<span class="hire-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg></span>
+				<span class="hire-txt">
+					<b>Hire me on Upwork</b>
+					<span>Contracts, milestones and payment protection, all through Upwork.</span>
+				</span>
+				<span class="hire-go" aria-hidden="true">↗</span>
+			</a>
+
+			<div class="hire-opt hire-mail">
+				<span class="hire-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+				<span class="hire-txt">
+					<b>Email me</b>
+					<span class="hire-addr">kumarnaitik7970@gmail.com</span>
+				</span>
+				<span class="hire-mail-btns">
+					<a class="btn btn-accent btn-sm" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=kumarnaitik7970@gmail.com&amp;su=Project%20inquiry%20from%20your%20portfolio" target="_blank" rel="noopener">Open in Gmail</a>
+					<button type="button" class="btn btn-ghost btn-sm" data-copy="kumarnaitik7970@gmail.com">Copy</button>
+				</span>
+			</div>
+		</div>
+	</dialog>
 
 	<!-- ============ ASK MY AI (client-side RAG) ============ -->
 	<button class="ai-fab ask-ai-trigger" type="button" aria-label="Ask my AI">

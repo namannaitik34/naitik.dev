@@ -825,7 +825,7 @@
 			{
 				id: 'contact', title: 'Contact & availability',
 				keys: 'contact hire hiring email reach available availability open freelance role job collaborate talk connect linkedin github',
-				a: "I'm open to AI/ML roles, freelance builds and collaborations. Email <a href=\"mailto:namannaitik34@gmail.com\">namannaitik34@gmail.com</a>, find me on <a href=\"https://linkedin.com/in/namannaitik34\" target=\"_blank\" rel=\"noopener\">LinkedIn</a> / <a href=\"https://github.com/namannaitik34\" target=\"_blank\" rel=\"noopener\">GitHub</a>, hire me on <a href=\"https://www.upwork.com/freelancers/~014d452819a80cc1ec\" target=\"_blank\" rel=\"noopener\">Upwork</a>, or use the <a href=\"#contact\">contact form</a>.",
+				a: "I'm open to AI/ML roles, freelance builds and collaborations. Email <a href=\"mailto:kumarnaitik7970@gmail.com\">kumarnaitik7970@gmail.com</a>, find me on <a href=\"https://linkedin.com/in/namannaitik34\" target=\"_blank\" rel=\"noopener\">LinkedIn</a> / <a href=\"https://github.com/namannaitik34\" target=\"_blank\" rel=\"noopener\">GitHub</a>, hire me on <a href=\"https://www.upwork.com/freelancers/~014d452819a80cc1ec\" target=\"_blank\" rel=\"noopener\">Upwork</a>, or use the <a href=\"#contact\">contact form</a>.",
 			},
 			{
 				id: 'resume', title: 'Resume',
